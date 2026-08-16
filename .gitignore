@@ -1,0 +1,19 @@
+﻿# Никогда не коммитить данные учащихся
+*.xlsx
+*.xls
+*.csv
+data/
+data_uns/
+
+# Генерируемое
+outputs/
+models/
+figures/
+catboost_info/
+cachedir/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
