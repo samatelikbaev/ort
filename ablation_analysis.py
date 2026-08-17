@@ -71,6 +71,9 @@ configs = {
     "Без всех calc_* признаков":         no_calc_cols,
     "Только calc_* + категориальные":    calc_cols + [c for c in x.columns if x[c].dtype == object],
     "Только calc_mean":                  ["calc_mean"] + [c for c in x.columns if x[c].dtype == object],
+    # Позиция Baker et al. (2023): демографию использовать для проверки
+    # справедливости, а не как предикторы. Здесь измеряется её цена.
+    "Без демографических признаков":     [c for c in x.columns if x[c].dtype != object],
 }
 
 ablation_results = []
